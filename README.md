@@ -1,2 +1,0 @@
-# giza
-mf-site
